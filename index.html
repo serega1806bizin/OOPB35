@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ЛР №5 – Підключення та використання зовнішніх бібліотек</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/lodash@4.17.21/lodash.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/dayjs@1/dayjs.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <div class="app" id="appRoot">
+      <header class="app-header">
+        <div class="app-header__left">
+          <h1>Лабораторна робота №5</h1>
+        </div>
+        <div class="app-header__right">
+          <div class="current-datetime">
+            <span>Зараз:</span>
+            <span id="currentDateTime"></span>
+          </div>
+          <div class="theme-toggle">
+            <label for="themeToggle">
+              Темна тема
+              <input type="checkbox" id="themeToggle" />
+            </label>
+          </div>
+        </div>
+      </header>
+
+      <main class="app-main">
+        <section class="panel panel--left">
+          <section class="card" id="formSection">
+            <h2>Додавання / редагування запису</h2>
+            <form id="studentForm">
+              <div class="form-row">
+                <label for="nameInput">Ім'я студента</label>
+                <input
+                  type="text"
+                  id="nameInput"
+                  name="name"
+                  placeholder="Напр. Сергій Б."
+                  required
+                />
+              </div>
+
+              <div class="form-row">
+                <label for="groupInput">Група</label>
+                <input
+                  type="text"
+                  id="groupInput"
+                  name="group"
+                  placeholder="Напр. КН-21"
+                  required
+                />
+              </div>
+
+              <div class="form-row">
+                <label for="scoreInput">Середній бал</label>
+                <input
+                  type="number"
+                  id="scoreInput"
+                  name="score"
+                  min="0"
+                  max="100"
+                  step="1"
+                  placeholder="0–100"
+                  required
+                />
+              </div>
+
+              <div class="form-row">
+                <label for="statusSelect">Статус</label>
+                <select id="statusSelect" name="status">
+                  <option value="active">Активний</option>
+                  <option value="on_probation">На перескладанні</option>
+                  <option value="expelled">Відрахований</option>
+                </select>
+              </div>
+
+              <div class="form-row">
+                <label for="deadlineInput">Дедлайн (дата)</label>
+                <input type="date" id="deadlineInput" name="deadline" />
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" id="saveStudentBtn">
+                  Зберегти запис
+                </button>
+                <button type="button" id="resetFormBtn">Очистити форму</button>
+              </div>
+
+              <input type="hidden" id="editingId" />
+            </form>
+          </section>
+
+          <section class="card" id="dateSettingsSection">
+            <h2>Робота з датами</h2>
+
+            <div class="form-row">
+              <label for="dateFormatSelect">Формат відображення дат</label>
+              <select id="dateFormatSelect">
+                <option value="YYYY-MM-DD">YYYY-MM-DD</option>
+                <option value="DD.MM.YYYY">DD.MM.YYYY</option>
+                <option value="DD/MM/YYYY">DD/MM/YYYY</option>
+                <option value="MMMM D, YYYY">MMMM D, YYYY</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="countdownDateInput">Дата дедлайну для відліку</label>
+              <input type="date" id="countdownDateInput" />
+            </div>
+
+            <p class="countdown-output">
+              Днів до дедлайну:
+              <span id="daysToDeadline">–</span>
+            </p>
+          </section>
+
+          <section class="card" id="chartSettingsSection">
+            <h2>Налаштування графіків</h2>
+
+            <div class="form-row">
+              <label for="chartColorSelect">Основний колір графіку</label>
+              <select id="chartColorSelect">
+                <option value="default">За замовчуванням</option>
+                <option value="blue">Синій</option>
+                <option value="green">Зелений</option>
+                <option value="red">Червоний</option>
+                <option value="orange">Помаранчевий</option>
+                <option value="purple">Фіолетовий</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="secondaryChartToggle">
+                <input type="checkbox" id="secondaryChartToggle" checked />
+                Показувати другу діаграму
+              </label>
+            </div>
+          </section>
+        </section>
+
+        <section class="panel panel--right">
+          <section class="card" id="controlsSection">
+            <h2>Керування даними</h2>
+
+            <div class="controls-grid">
+              <div class="control-block">
+                <label for="searchInput">Пошук за ім'ям / групою</label>
+                <input
+                  type="text"
+                  id="searchInput"
+                  placeholder="Почни вводити текст…"
+                />
+              </div>
+
+              <div class="control-block">
+                <label for="thresholdInput">Поріг середнього балу</label>
+                <div class="inline-row">
+                  <input
+                    type="number"
+                    id="thresholdInput"
+                    min="0"
+                    max="100"
+                    step="1"
+                    value="80"
+                  />
+                  <label class="inline-label">
+                    <input type="checkbox" id="onlyHighScoreCheckbox" />
+                    Показувати лише &gt;=
+                    <span id="thresholdLabel">80</span>
+                  </label>
+                </div>
+              </div>
+
+              <div class="control-block">
+                <span class="control-title">Сортування</span>
+                <div class="sort-buttons">
+                  <button
+                    type="button"
+                    class="sort-btn"
+                    data-sort-field="name"
+                    data-sort-direction="asc"
+                  >
+                    Ім'я ↑
+                  </button>
+                  <button
+                    type="button"
+                    class="sort-btn"
+                    data-sort-field="name"
+                    data-sort-direction="desc"
+                  >
+                    Ім'я ↓
+                  </button>
+                  <button
+                    type="button"
+                    class="sort-btn"
+                    data-sort-field="score"
+                    data-sort-direction="asc"
+                  >
+                    Бал ↑
+                  </button>
+                  <button
+                    type="button"
+                    class="sort-btn"
+                    data-sort-field="score"
+                    data-sort-direction="desc"
+                  >
+                    Бал ↓
+                  </button>
+                </div>
+              </div>
+
+              <div class="control-block">
+                <span class="control-title">Дані та збереження</span>
+                <div class="storage-buttons">
+                  <button type="button" id="loadFromJsonBtn">
+                    Завантажити з JSON (Axios)
+                  </button>
+                  <button type="button" id="loadDemoDataBtn">Демо-дані</button>
+                  <button type="button" id="saveToStorageBtn">
+                    Зберегти в localStorage
+                  </button>
+                  <button type="button" id="clearStorageBtn">
+                    Очистити localStorage
+                  </button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="card" id="tableSection">
+            <h2>Список студентів</h2>
+            <p class="hint">
+              Подвійний клік по полю в таблиці – редагування. Після змін графік
+              буде оновлено.
+            </p>
+
+            <div class="table-wrapper">
+              <table id="studentsTable">
+                <thead>
+                  <tr>
+                    <th>#</th>
+                    <th>Ім'я</th>
+                    <th>Група</th>
+                    <th>Середній бал</th>
+                    <th>Статус</th>
+                    <th>Дедлайн</th>
+                    <th>Дії</th>
+                  </tr>
+                </thead>
+                <tbody id="studentsTableBody"></tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="card" id="chartsSection">
+            <h2>Візуалізація даних</h2>
+
+            <div class="charts-grid">
+              <div class="chart-block">
+                <h3>Стовпчикова діаграма (бали студентів)</h3>
+                <canvas id="scoreBarChart"></canvas>
+              </div>
+
+              <div class="chart-block" id="secondaryChartBlock">
+                <h3>Кругова діаграма (розподіл за рівнями)</h3>
+                <canvas id="scorePieChart"></canvas>
+              </div>
+            </div>
+          </section>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

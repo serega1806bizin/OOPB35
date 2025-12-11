@@ -1,0 +1,482 @@
+[
+  {
+    "id": "1",
+    "name": "Іван Петренко",
+    "group": "КН-21",
+    "score": 92,
+    "status": "active",
+    "deadline": "2025-02-01"
+  },
+  {
+    "id": "2",
+    "name": "Марія Іваненко",
+    "group": "КН-22",
+    "score": 78,
+    "status": "on_probation",
+    "deadline": "2025-03-12"
+  },
+  {
+    "id": "3",
+    "name": "Олег Сидоренко",
+    "group": "КН-21",
+    "score": 55,
+    "status": "active",
+    "deadline": "2025-04-05"
+  },
+  {
+    "id": "4",
+    "name": "Анна Коваленко",
+    "group": "КН-23",
+    "score": 88,
+    "status": "active",
+    "deadline": "2025-01-25"
+  },
+  {
+    "id": "5",
+    "name": "Віктор Гончар",
+    "group": "КН-24",
+    "score": 64,
+    "status": "active",
+    "deadline": "2025-05-10"
+  },
+  {
+    "id": "6",
+    "name": "Катерина Лисенко",
+    "group": "КН-22",
+    "score": 81,
+    "status": "active",
+    "deadline": "2025-06-18"
+  },
+  {
+    "id": "7",
+    "name": "Дмитро Савчук",
+    "group": "КН-23",
+    "score": 47,
+    "status": "active",
+    "deadline": "2025-02-20"
+  },
+  {
+    "id": "8",
+    "name": "Софія Андрусенко",
+    "group": "КН-21",
+    "score": 90,
+    "status": "active",
+    "deadline": "2025-01-30"
+  },
+  {
+    "id": "9",
+    "name": "Ганна Шевчук",
+    "group": "КН-24",
+    "score": 73,
+    "status": "active",
+    "deadline": "2025-03-03"
+  },
+  {
+    "id": "10",
+    "name": "Максим Єрмоленко",
+    "group": "КН-22",
+    "score": 59,
+    "status": "on_probation",
+    "deadline": "2025-02-14"
+  },
+  {
+    "id": "11",
+    "name": "Ілля Кравченко",
+    "group": "КН-23",
+    "score": 85,
+    "status": "active",
+    "deadline": "2025-04-09"
+  },
+  {
+    "id": "12",
+    "name": "Олександр Тимошенко",
+    "group": "КН-24",
+    "score": 62,
+    "status": "active",
+    "deadline": "2025-05-07"
+  },
+  {
+    "id": "13",
+    "name": "Олексій Поліщук",
+    "group": "КН-21",
+    "score": 49,
+    "status": "active",
+    "deadline": "2025-06-11"
+  },
+  {
+    "id": "14",
+    "name": "Марина Романенко",
+    "group": "КН-22",
+    "score": 94,
+    "status": "active",
+    "deadline": "2025-03-29"
+  },
+  {
+    "id": "15",
+    "name": "Юрій Клименко",
+    "group": "КН-23",
+    "score": 57,
+    "status": "active",
+    "deadline": "2025-01-19"
+  },
+  {
+    "id": "16",
+    "name": "Єлизавета Дорошенко",
+    "group": "КН-24",
+    "score": 76,
+    "status": "active",
+    "deadline": "2025-05-02"
+  },
+  {
+    "id": "17",
+    "name": "Кирило Бондар",
+    "group": "КН-21",
+    "score": 83,
+    "status": "active",
+    "deadline": "2025-04-16"
+  },
+  {
+    "id": "18",
+    "name": "Дарина Зінченко",
+    "group": "КН-22",
+    "score": 67,
+    "status": "active",
+    "deadline": "2025-03-22"
+  },
+  {
+    "id": "19",
+    "name": "Артем Назаренко",
+    "group": "КН-23",
+    "score": 52,
+    "status": "on_probation",
+    "deadline": "2025-06-15"
+  },
+  {
+    "id": "20",
+    "name": "Тетяна Федоренко",
+    "group": "КН-24",
+    "score": 95,
+    "status": "active",
+    "deadline": "2025-02-04"
+  },
+  {
+    "id": "21",
+    "name": "Роман Середа",
+    "group": "КН-21",
+    "score": 43,
+    "status": "active",
+    "deadline": "2025-04-27"
+  },
+  {
+    "id": "22",
+    "name": "Світлана Пархоменко",
+    "group": "КН-22",
+    "score": 89,
+    "status": "active",
+    "deadline": "2025-03-17"
+  },
+  {
+    "id": "23",
+    "name": "Богдан Гуменюк",
+    "group": "КН-23",
+    "score": 60,
+    "status": "active",
+    "deadline": "2025-05-14"
+  },
+  {
+    "id": "24",
+    "name": "Аліна Ткаченко",
+    "group": "КН-24",
+    "score": 71,
+    "status": "active",
+    "deadline": "2025-01-28"
+  },
+  {
+    "id": "25",
+    "name": "Євген Черненко",
+    "group": "КН-21",
+    "score": 87,
+    "status": "active",
+    "deadline": "2025-06-09"
+  },
+  {
+    "id": "26",
+    "name": "Катерина Гайдай",
+    "group": "КН-22",
+    "score": 58,
+    "status": "on_probation",
+    "deadline": "2025-02-12"
+  },
+  {
+    "id": "27",
+    "name": "Ігор Бабенко",
+    "group": "КН-23",
+    "score": 80,
+    "status": "active",
+    "deadline": "2025-03-30"
+  },
+  {
+    "id": "28",
+    "name": "Вероніка Ковтун",
+    "group": "КН-24",
+    "score": 90,
+    "status": "active",
+    "deadline": "2025-04-02"
+  },
+  {
+    "id": "29",
+    "name": "Сергій Омельчук",
+    "group": "КН-21",
+    "score": 63,
+    "status": "active",
+    "deadline": "2025-06-06"
+  },
+  {
+    "id": "30",
+    "name": "Настя Гладка",
+    "group": "КН-22",
+    "score": 54,
+    "status": "active",
+    "deadline": "2025-05-18"
+  },
+  {
+    "id": "31",
+    "name": "Влад Юрченко",
+    "group": "КН-23",
+    "score": 82,
+    "status": "active",
+    "deadline": "2025-03-09"
+  },
+  {
+    "id": "32",
+    "name": "Ніна Левченко",
+    "group": "КН-24",
+    "score": 48,
+    "status": "on_probation",
+    "deadline": "2025-01-22"
+  },
+  {
+    "id": "33",
+    "name": "Ярослав Литвин",
+    "group": "КН-21",
+    "score": 91,
+    "status": "active",
+    "deadline": "2025-04-14"
+  },
+  {
+    "id": "34",
+    "name": "Ольга Дяченко",
+    "group": "КН-22",
+    "score": 72,
+    "status": "active",
+    "deadline": "2025-06-20"
+  },
+  {
+    "id": "35",
+    "name": "Андрій Павленко",
+    "group": "КН-23",
+    "score": 66,
+    "status": "active",
+    "deadline": "2025-03-24"
+  },
+  {
+    "id": "36",
+    "name": "Маргарита Сосновська",
+    "group": "КН-24",
+    "score": 97,
+    "status": "active",
+    "deadline": "2025-02-17"
+  },
+  {
+    "id": "37",
+    "name": "Станіслав Гурин",
+    "group": "КН-21",
+    "score": 40,
+    "status": "active",
+    "deadline": "2025-01-26"
+  },
+  {
+    "id": "38",
+    "name": "Поліна Герасименко",
+    "group": "КН-22",
+    "score": 75,
+    "status": "active",
+    "deadline": "2025-05-09"
+  },
+  {
+    "id": "39",
+    "name": "Марк Дрозд",
+    "group": "КН-23",
+    "score": 84,
+    "status": "active",
+    "deadline": "2025-06-05"
+  },
+  {
+    "id": "40",
+    "name": "Каріна Луценко",
+    "group": "КН-24",
+    "score": 69,
+    "status": "active",
+    "deadline": "2025-03-05"
+  },
+  {
+    "id": "41",
+    "name": "Валерія Біла",
+    "group": "КН-21",
+    "score": 77,
+    "status": "active",
+    "deadline": "2025-04-08"
+  },
+  {
+    "id": "42",
+    "name": "Богдан Корнієнко",
+    "group": "КН-22",
+    "score": 56,
+    "status": "on_probation",
+    "deadline": "2025-01-18"
+  },
+  {
+    "id": "43",
+    "name": "Дана Білоус",
+    "group": "КН-23",
+    "score": 93,
+    "status": "active",
+    "deadline": "2025-03-01"
+  },
+  {
+    "id": "44",
+    "name": "Олена Гарбуз",
+    "group": "КН-24",
+    "score": 79,
+    "status": "active",
+    "deadline": "2025-05-04"
+  },
+  {
+    "id": "45",
+    "name": "Павло Чуприненко",
+    "group": "КН-21",
+    "score": 65,
+    "status": "active",
+    "deadline": "2025-02-28"
+  },
+  {
+    "id": "46",
+    "name": "Ірина Голуб",
+    "group": "КН-22",
+    "score": 71,
+    "status": "active",
+    "deadline": "2025-04-19"
+  },
+  {
+    "id": "47",
+    "name": "Олександра Бец",
+    "group": "КН-23",
+    "score": 83,
+    "status": "active",
+    "deadline": "2025-05-27"
+  },
+  {
+    "id": "48",
+    "name": "Руслан Мороз",
+    "group": "КН-24",
+    "score": 45,
+    "status": "active",
+    "deadline": "2025-06-01"
+  },
+  {
+    "id": "49",
+    "name": "Леся Полтавець",
+    "group": "КН-21",
+    "score": 88,
+    "status": "active",
+    "deadline": "2025-02-07"
+  },
+  {
+    "id": "50",
+    "name": "Дмитро Кушнір",
+    "group": "КН-22",
+    "score": 74,
+    "status": "active",
+    "deadline": "2025-03-11"
+  },
+  {
+    "id": "51",
+    "name": "Єва Демчук",
+    "group": "КН-23",
+    "score": 58,
+    "status": "on_probation",
+    "deadline": "2025-06-10"
+  },
+  {
+    "id": "52",
+    "name": "Валентин Білан",
+    "group": "КН-24",
+    "score": 82,
+    "status": "active",
+    "deadline": "2025-04-01"
+  },
+  {
+    "id": "53",
+    "name": "Аліса Семенюк",
+    "group": "КН-21",
+    "score": 61,
+    "status": "active",
+    "deadline": "2025-05-12"
+  },
+  {
+    "id": "54",
+    "name": "Радомир Кравець",
+    "group": "КН-22",
+    "score": 99,
+    "status": "active",
+    "deadline": "2025-03-26"
+  },
+  {
+    "id": "55",
+    "name": "Олексій Возний",
+    "group": "КН-23",
+    "score": 70,
+    "status": "active",
+    "deadline": "2025-04-22"
+  },
+  {
+    "id": "56",
+    "name": "Ксенія Малиш",
+    "group": "КН-24",
+    "score": 53,
+    "status": "active",
+    "deadline": "2025-06-03"
+  },
+  {
+    "id": "57",
+    "name": "Гліб Степаненко",
+    "group": "КН-21",
+    "score": 86,
+    "status": "active",
+    "deadline": "2025-01-21"
+  },
+  {
+    "id": "58",
+    "name": "Віолетта Мельник",
+    "group": "КН-22",
+    "score": 68,
+    "status": "active",
+    "deadline": "2025-02-23"
+  },
+  {
+    "id": "59",
+    "name": "Тимофій Скуба",
+    "group": "КН-23",
+    "score": 44,
+    "status": "active",
+    "deadline": "2025-05-29"
+  },
+  {
+    "id": "60",
+    "name": "Соломія Кіріченко",
+    "group": "КН-24",
+    "score": 94,
+    "status": "active",
+    "deadline": "2025-03-15"
+  }
+]
